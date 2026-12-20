@@ -3,7 +3,7 @@
 [English](README.md) | [简体中文](README.zh.md)
 
 [![npm](https://img.shields.io/npm/v/dsh-sophia-entities?style=flat-square)](https://www.npmjs.com/package/dsh-sophia-entities)
-[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT%20%2B%20MITNC--1.0-blue?style=flat-square)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/AEmbers/dsh-sophia-entities?include_prereleases&style=flat-square)](https://github.com/AEmbers/dsh-sophia-entities/releases)
 [![Listed on Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com/p/AEmbers/dsh-sophia-entities/)
 
@@ -163,4 +163,4 @@ The collaboration shape of dsh-sophia-entities — named agent members, Channels
 
 ## License
 
-[MIT](LICENSE)
+Dual-layered licensing: upstream `dsh-agent-team` code remains under [MIT](LICENSE); AEmbers additions and modifications are under [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).

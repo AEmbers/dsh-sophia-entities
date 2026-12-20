@@ -3,7 +3,7 @@
 [English](README.md) | 简体中文
 
 [![npm](https://img.shields.io/npm/v/dsh-sophia-entities?style=flat-square)](https://www.npmjs.com/package/dsh-sophia-entities)
-[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT%20%2B%20MITNC--1.0-blue?style=flat-square)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/AEmbers/dsh-sophia-entities?include_prereleases&style=flat-square)](https://github.com/AEmbers/dsh-sophia-entities/releases)
 [![Listed on Awesome DSH Plugin](https://awesome-dsh-plugin.com/badge.svg)](https://awesome-dsh-plugin.com/p/AEmbers/dsh-sophia-entities/)
 
@@ -163,4 +163,4 @@ dsh-sophia-entities 的协作形态——具名 Agent 成员、Channel、Task Th
 
 ## 许可证
 
-[MIT](LICENSE)
+分层协议授权：上游 `dsh-agent-team` 既有代码继续适用 [MIT](LICENSE)；AEmbers 的新增与修改部分适用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
